@@ -17,6 +17,7 @@ Application de prise, gestion et partage de notes personnelles de cours.
 
 # Fonctionnalités additionnelles
 -	Calendrier.
+
 # Contraintes 
 -	Utilisation du framework Laravel.
 
