@@ -5,19 +5,26 @@ Cours de développement WEB de troisième année de Bachelor.
 Application de prise, gestion et partage de notes personnelles de cours.
 
 # Fonctionnalités
--	Enregistrement et Authentification.
--	Création/Edition/Gestion des notes personnelles (dossiers,…).
--	Partage avec d’autres utilisateurs ou groupes d’utilisateurs.(classe, cours, ...).
--	Ajout de documents annexes.
--	Listage de notes.
--       Generation liens publiques.
--       Ajout d'établissement.
--       Ajout de classe.
--       Ajout de cours.
+
+Nous allons dans un premier temps considérer que l'application.
+
+-   Enregistrement/Authentification des utilisateurs.
+-   En tant qu'utilisateur connecté
+    -   Créer une/des classes
+    -   Ajouter des cours spécifiques à une classe
+    -   Gérer la visibilité/accès de la classe et des notes de celles-ci (lecture/écriture, invitation ou adhérence à la demande, etc.)
+    -   Inviter des utilisateurs à rejoindre la classe / gérer les droits de ceux-ci
+    -   Créer/éditer/supprimer/lire des notes de cours appartenant à la classe (CRUD)
+           - Les notes appartiennent à un dossier propre au cours, sont datées avec un titre et un auteur.
+    -   Rejoindre une autre classe (sur invitation ou de soi-même dépendant des droits)
+    -   Rechercher une classe
+    -   Uploader un fichier de note externe (pas rédigé sur le site internet)
+    -   Se désinscrire (les fichiers et notes ajoutés persistent)
 
 # Fonctionnalités additionnelles
--	Calendrier.
+-   Calendrier ajout devoirs/Travaux/horaires/salles.
 
 # Contraintes 
--	Utilisation du framework Laravel.
+-   Utilisation du framework Laravel.
+-   Interfaçage d'une base de données
 
