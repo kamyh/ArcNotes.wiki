@@ -18,6 +18,7 @@
 * scholarDate
 * createur -> users.id
 * school -> school.id
+* admin -> users.id
 
 ## Lessons
 * id
@@ -25,6 +26,7 @@
 * date
 * createur -> users.id
 * idClass -> classes.id
+* admin -> users.id
 
 ## Notes
 * id
