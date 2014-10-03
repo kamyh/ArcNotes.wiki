@@ -20,9 +20,13 @@ Nous allons dans un premier temps considérer que l'application.
     -   Rechercher une classe
     -   Uploader un fichier de note externe (pas rédigé sur le site internet)
     -   Se désinscrire (les fichiers et notes ajoutés persistent)
+    -   Les ayants droits peuvent partager un dossier ou un fichier de notes à la manière de dropbox (lien publique avec clé)
 
 # Fonctionnalités additionnelles
 -   Calendrier ajout devoirs/Travaux/horaires/salles.
+-   Télécharger les notes (pdf)
+-   Rating des notes
+
 
 # Contraintes 
 -   Utilisation du framework Laravel.
