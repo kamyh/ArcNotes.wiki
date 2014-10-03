@@ -14,6 +14,8 @@
 ## Classes
 * id
 * name
+* school
+* scholarDate
 * createur -> users.id
 
 ## Lessons
@@ -25,5 +27,7 @@
 
 ## Notes
 * id
+* path ???
+* creationDate
 * owner -> users.id
 
