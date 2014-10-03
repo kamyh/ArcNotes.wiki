@@ -17,6 +17,7 @@
 * school
 * scholarDate
 * createur -> users.id
+* school -> school.id
 
 ## Lessons
 * id
@@ -30,4 +31,9 @@
 * path ???
 * creationDate
 * owner -> users.id
+
+## Shcool
+* id
+* name
+* location
 
