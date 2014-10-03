@@ -10,6 +10,7 @@ Application de prise, gestion et partage de notes personnelles de cours.
 -	Partage avec d’autres utilisateurs ou groupes d’utilisateurs.
 -	Ajout de documents annexes.
 -	Listage de notes
+-       Generation liens publiques
 
 # Fonctionnalités additionnelles
 -	Calendrier.
