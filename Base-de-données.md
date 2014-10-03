@@ -35,5 +35,13 @@
 ## Shcool
 * id
 * name
-* location
+* location -> location.id
+
+## Location
+* id
+* npa
+* city
+* country
+* adresse
+
 
