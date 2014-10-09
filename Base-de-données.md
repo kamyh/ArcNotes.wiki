@@ -39,6 +39,11 @@
 * name
 * location -> location.id
 
+## Files
+* id
+* path
+* classes -> classes.id
+
 ## Location
 * id
 * npa
