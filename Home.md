@@ -6,8 +6,6 @@ Application de prise, gestion et partage de notes personnelles de cours.
 
 # Fonctionnalités
 
-Nous allons dans un premier temps considérer que l'application.
-
 -   Enregistrement/Authentification des utilisateurs.
 -   En tant qu'utilisateur connecté
     -   Créer une/des classes
