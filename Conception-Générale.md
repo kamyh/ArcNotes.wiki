@@ -1,5 +1,5 @@
 ## Use Cases
-Voir [cette image.](https://github.com/kamyh/ArcNotes/blob/master/divers/specs/usecases.png)
+![cette image.](https://github.com/kamyh/ArcNotes/blob/master/divers/specs/usecases.png)
 
 ## Interface
 
