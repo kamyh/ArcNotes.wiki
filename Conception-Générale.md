@@ -12,4 +12,8 @@ La plupart de la fenêtre sera occupée par le contenu (en rouge) de la page.
 
 ## Description des Use Cases
 
-Une description des use cases se trouve dans le dossier divers/specs/spec_arcnotes.odt
+Une description des use cases se trouve [ici]
+
+## Documentation
+
+Le pdf de la documentation se trouve 
