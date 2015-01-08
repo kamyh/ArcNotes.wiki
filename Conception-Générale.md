@@ -11,3 +11,5 @@ A gauche, en vert, on voit une barre de menus contextuels. Celle-ci contient le 
 La plupart de la fenêtre sera occupée par le contenu (en rouge) de la page.
 
 ## Description des Use Cases
+
+Une description des use cases se trouve dans le dossier divers/specs/spec_arcnotes.odt
