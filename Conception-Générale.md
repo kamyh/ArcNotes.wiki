@@ -12,7 +12,7 @@ La plupart de la fenêtre sera occupée par le contenu (en rouge) de la page.
 
 ## Description des Use Cases
 
-Une description des use cases se trouve [ici]
+Une description des use cases se trouve [ici](https://github.com/kamyh/ArcNotes/blob/master/divers/specs/spec_arcnotes.odt?raw=true)
 
 ## Documentation
 
