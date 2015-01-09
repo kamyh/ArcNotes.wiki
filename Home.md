@@ -33,3 +33,6 @@ Application de prise, gestion et partage de notes personnelles de cours.
 ## [Conception Générale](Conception-Générale)
 
 ##[Documentation](Documentation)
+
+## Note
+Le site a été designé sous Firefox et est destiné à être utilisé en 1080p.
