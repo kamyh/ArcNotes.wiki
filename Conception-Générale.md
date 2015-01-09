@@ -15,3 +15,5 @@ La plupart de la fenêtre sera occupée par le contenu (en rouge) de la page.
 Une description des use cases se trouve dans le document de spécification [ici](https://github.com/kamyh/ArcNotes/blob/master/divers/specs/spec_arcnotes.odt?raw=true) (.odt)
 
 ## Modèle de données
+
+![db_schema](https://raw.githubusercontent.com/kamyh/ArcNotes/master/divers/doc/arcnotes_db.png)
